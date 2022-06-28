@@ -1,2 +1,5 @@
-## T1 - Running all tests and calculate coverage percentage
+## T1 - Run tests locally and collect the coverage.
+- [ ] abc
+
+## T2 - Run SQ scanner locally and report.
 - [ ] abc
