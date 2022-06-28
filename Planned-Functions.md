@@ -1,7 +1,7 @@
-- [ ] Run tests locally and collect the coverage.
-- [ ] Verify the coverage percentage as per super-hook preferences.
-- [ ] Commit with the git user profile setup in super-hook preferences.
-- [ ] Verify structure of all files in the repo according to the extension.
-- [ ] Find vulnerabilities in the code and report.
-- [ ] Run SQ scanner locally and report.
-- [ ] Verify source code for any secret exposure.
+- [ ] **[T1]** Run tests locally and collect the coverage.
+- [ ] **[V1]** Verify the coverage percentage as per super-hook preferences.
+- [ ] **[G1]** Commit with the git user profile setup in super-hook preferences.
+- [ ] **[V2]** Verify structure of all files in the repo according to the extension.
+- [ ] **[V3]** Find vulnerabilities in the code and report.
+- [ ] **[T2]** Run SQ scanner locally and report.
+- [ ] **[V4]** Verify source code for any secret exposure.
